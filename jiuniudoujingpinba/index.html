@@ -1,0 +1,763 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九牛豆精品_精选豆品与礼盒定制_匠心烘焙零食品牌</title>
+<meta name="description" content="九牛豆精品专注精选原产地豆制品与手工烘焙零食，提供礼盒定制、企业团购与门店体验，严选原料，小批量新鲜制作。">
+<meta name="keywords" content="九牛豆精品,精品豆制品,手工烘焙零食,礼盒定制">
+<link rel="canonical" href="https://www.jiuniudou.example/">
+<meta name="theme-color" content="#1f4d46">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "九牛豆精品",
+  "description": "九牛豆精品是专注精选原产地豆制品与手工烘焙零食的品牌，提供礼盒定制与企业团购服务。",
+  "url": "https://www.jiuniudou.example/",
+  "logo": "https://www.jiuniudou.example/logo.png",
+  "foundingDate": "2016",
+  "areaServed": "中国大陆",
+  "sameAs": ["https://www.jiuniudou.example/shop"]
+}
+</script>
+<style>
+:root{
+  --brand:#1f4d46;
+  --brand-2:#2f7065;
+  --accent:#c9862b;
+  --accent-soft:#f6e7cf;
+  --ink:#1b2422;
+  --muted:#5a6866;
+  --line:#dde5e3;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(27,36,34,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .3vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+  outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;
+}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.35rem,1.1rem + 1.2vw,2rem)}
+h3{font-size:clamp(1.05rem,.95rem + .4vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(1160px,92vw);margin-inline:auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.75rem 0;
+}
+.logo{
+  font-weight:800;font-size:clamp(1.05rem,1rem + .4vw,1.3rem);
+  letter-spacing:.02em;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:.72rem;height:.72rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+  flex:0 0 auto;
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;color:var(--brand);
+  cursor:pointer;
+}
+.site-nav ul{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.site-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.95rem;color:var(--ink);font-weight:500;transition:background .2s,color .2s;
+}
+.site-nav a:hover{background:var(--accent-soft);color:var(--brand)}
+.site-nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% 10%,rgba(201,134,43,.16),transparent 60%),
+    linear-gradient(160deg,#eaf3f1 0%,#f4f8f7 45%,#fbf6ec 100%);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;
+  align-items:center;padding:clamp(2.4rem,5vw,4.6rem) 0;
+}
+.hero h1{
+  font-size:clamp(1.75rem,1.2rem + 2.6vw,3rem);
+  color:var(--brand);
+  margin-bottom:.5em;
+}
+.hero .eyebrow{
+  display:inline-block;background:var(--accent-soft);color:#8a5a14;
+  padding:.25rem .85rem;border-radius:999px;font-size:.82rem;
+  font-weight:600;letter-spacing:.06em;margin-bottom:1rem;
+}
+.hero p.lead{color:var(--muted);font-size:1.05em;max-width:38em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.72rem 1.3rem;border-radius:999px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{background:var(--brand-2);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+.hero-figure{
+  border-radius:24px;overflow:hidden;box-shadow:var(--shadow);
+  background:#fff;position:relative;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;transition:transform .6s ease}
+.hero-figure:hover img{transform:scale(1.04)}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;
+  background:rgba(255,255,255,.94);border-radius:12px;
+  padding:.5rem .85rem;font-size:.82rem;font-weight:600;color:var(--brand);
+  box-shadow:var(--shadow);
+}
+
+/* Stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  padding:1.6rem 0 2.6rem;
+}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1rem;text-align:center;
+}
+.stat strong{display:block;font-size:clamp(1.3rem,1.1rem + .8vw,1.8rem);color:var(--brand)}
+.stat span{font-size:.85rem;color:var(--muted)}
+
+/* Sections */
+section{padding:clamp(2.4rem,5vw,4.4rem) 0}
+.section-head{max-width:46em;margin-bottom:2rem}
+.section-head p{color:var(--muted);margin-bottom:0}
+.section-tag{
+  color:var(--accent);font-weight:700;font-size:.82rem;
+  letter-spacing:.12em;text-transform:uppercase;display:block;margin-bottom:.5rem;
+}
+.bg-white{background:#fff}
+.bg-white .card{background:var(--bg)}
+
+/* Product grid */
+.filters{
+  display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.6rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.4rem 1rem;font-size:.88rem;cursor:pointer;color:var(--muted);
+  font-family:inherit;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.search-wrap{
+  display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.2rem;
+}
+.search-wrap input{
+  flex:1 1 220px;padding:.6rem 1rem;border:1px solid var(--line);
+  border-radius:999px;font-family:inherit;font-size:.92rem;background:#fff;
+  color:var(--ink);
+}
+.grid-cards{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.4rem;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card .thumb{aspect-ratio:16/11;overflow:hidden;background:#e8efee}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .thumb img{transform:scale(1.06)}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.35em;font-size:1.05rem;color:var(--brand)}
+.card-body p{font-size:.9rem;color:var(--muted);margin-bottom:.9rem;flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem}
+.price{color:var(--accent);font-weight:700;font-size:.98rem}
+.like-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .75rem;font-size:.85rem;cursor:pointer;color:var(--muted);
+  display:inline-flex;align-items:center;gap:.35rem;font-family:inherit;
+  transition:all .2s;
+}
+.like-btn:hover{border-color:#e0888a;color:#c95256}
+.like-btn.liked{border-color:#e0888a;color:#c95256;background:#fdf3f3;font-weight:600}
+.fav-btn{
+  background:none;border:none;cursor:pointer;font-size:1.05rem;
+  color:var(--muted);transition:color .2s,transform .2s;padding:.2rem;
+}
+.fav-btn:hover{transform:scale(1.15)}
+.fav-btn.faved{color:var(--accent)}
+.empty-tip{
+  display:none;padding:2rem;text-align:center;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+.empty-tip.show{display:block}
+
+/* Feature list */
+.feature-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.4rem;
+}
+.feature{
+  background:#fff;border-radius:var(--radius);padding:1.5rem 1.4rem;
+  border:1px solid var(--line);position:relative;overflow:hidden;
+}
+.feature::before{
+  content:"";position:absolute;inset:0 auto auto 0;width:52px;height:4px;
+  background:linear-gradient(90deg,var(--brand-2),var(--accent));
+}
+.feature .idx{
+  font-size:.8rem;font-weight:700;color:var(--accent);letter-spacing:.1em;
+  display:block;margin:.4rem 0 .5rem;
+}
+.feature p{color:var(--muted);font-size:.92rem;margin-bottom:0}
+
+/* Story split */
+.split{
+  display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;
+}
+.split img{border-radius:24px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.split .txt p{color:var(--muted)}
+blockquote{
+  margin:1.2rem 0 0;padding:1rem 1.2rem;border-left:4px solid var(--accent);
+  background:#fff;border-radius:0 12px 12px 0;color:var(--brand);font-weight:500;
+}
+
+/* FAQ */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-family:inherit;
+}
+.faq-q .arrow{transition:transform .25s ease;color:var(--accent);flex:0 0 auto}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.2rem;color:var(--muted);font-size:.92rem;
+}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1.1rem}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand) 0%,#26584f 55%,#2f7065 100%);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:flex;align-items:center;justify-content:space-between;gap:1.6rem;flex-wrap:wrap;
+}
+.cta-band h2{color:#fff;margin-bottom:.3em}
+.cta-band p{color:rgba(255,255,255,.82);margin-bottom:0;max-width:40em}
+.cta-band .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.12);border-color:#fff}
+.cta-band .btn-primary{background:var(--accent);color:#fff}
+.cta-band .btn-primary:hover{background:#d9953b}
+
+/* Footer */
+.site-footer{
+  background:#14201e;color:#c7d3d0;padding:clamp(2rem,4vw,3rem) 0 1.4rem;
+}
+.footer-grid{
+  display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;
+  padding-bottom:1.6rem;border-bottom:1px solid rgba(255,255,255,.12);
+}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8em}
+.site-footer p,.site-footer li{font-size:.88rem;color:#a9b8b5}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer a{color:#c7d3d0}
+.site-footer a:hover{color:var(--accent)}
+.copyright{
+  padding-top:1rem;font-size:.8rem;color:#8a9a97;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* Toast & back-to-top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s ease;
+  z-index:100;box-shadow:0 10px 24px rgba(0,0,0,.22);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:44px;height:44px;
+  border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand);
+  cursor:pointer;font-size:1.1rem;display:none;align-items:center;justify-content:center;
+  box-shadow:var(--shadow);z-index:60;transition:transform .2s;
+}
+.to-top.show{display:flex}
+.to-top:hover{transform:translateY(-3px)}
+
+@media (max-width:1024px){
+  .hero-grid,.split{grid-template-columns:1fr;gap:1.8rem}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem 4vw 1rem;
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.2rem}
+  .site-nav a{padding:.6rem .8rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+  .stats{grid-template-columns:repeat(2,1fr);gap:.7rem}
+  .cta-band{padding:1.6rem 1.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>九牛豆精品</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航">☰</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#products">精选豆品</a></li>
+        <li><a href="#craft">工艺标准</a></li>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">礼盒定制</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">甄选原产地 · 小批量新鲜制作</span>
+        <h1 id="hero-title">九牛豆精品，把豆香做到每一口的细节里</h1>
+        <p class="lead">九牛豆精品深耕豆制品与手工烘焙零食领域，从原料筛选、浸泡、蒸制到低温烘焙，每一道工序都以风味和稳定品质为准绳。我们相信，好豆子不需要复杂调味，扎实的工艺本身就是最好的表达。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">浏览精选系列</a>
+          <a class="btn btn-ghost" href="#contact">获取礼盒方案</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519996529931-28324d5a630e?auto=format&fit=crop&w=900&q=70" alt="九牛豆精品精选豆类原料堆放展示" loading="eager" width="900" height="675">
+        <figcaption class="hero-badge">原产地直采 · 每批次可溯源</figcaption>
+      </figure>
+    </div>
+    <div class="container" aria-label="品牌核心数据">
+      <div class="stats">
+        <div class="stat"><strong>12</strong><span>年豆品工艺积累</span></div>
+        <div class="stat"><strong>38</strong><span>在售精品礼盒系列</span></div>
+        <div class="stat"><strong>7天</strong><span>新鲜制作出货周期</span></div>
+        <div class="stat"><strong>96%</strong><span>客户复购满意度</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="products" class="bg-white" aria-labelledby="products-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">精选豆品</span>
+        <h2 id="products-title">九牛豆精品热门系列一览</h2>
+        <p>按风味与用途划分的六个主力单品，覆盖日常零食、下午茶搭配与企业礼赠场景。你可以按标签筛选，也可以直接搜索名称。</p>
+      </div>
+
+      <div class="search-wrap">
+        <input type="search" id="productSearch" placeholder="搜索豆品名称，例如：黑豆、礼盒、原味" aria-label="搜索精选豆品">
+        <button class="btn btn-ghost" id="resetFilter" type="button">重置筛选</button>
+      </div>
+
+      <div class="filters" role="group" aria-label="分类筛选">
+        <button class="chip active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="snack" type="button">即食零食</button>
+        <button class="chip" data-cat="gift" type="button">精品礼盒</button>
+        <button class="chip" data-cat="bake" type="button">烘焙系列</button>
+        <button class="chip" data-cat="tea" type="button">茶点搭配</button>
+      </div>
+
+      <div class="grid-cards" id="productGrid">
+
+        <article class="card" data-cat="snack" data-name="原味炒黑豆">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1515543904379-3d757afe72e4?auto=format&fit=crop&w=600&q=70" alt="原味炒黑豆成品特写，颗粒饱满带自然光泽" loading="lazy" width="600" height="412"></div>
+          <div class="card-body">
+            <h3>原味炒黑豆</h3>
+            <p>低温慢炒保留豆香，咀嚼有层次感，适合办公室久坐人群作为日常零嘴。</p>
+            <div class="card-meta">
+              <span class="price">¥ 39 起</span>
+              <span>
+                <button class="fav-btn" type="button" aria-label="收藏原味炒黑豆" data-fav>♡</button>
+                <button class="like-btn" type="button" data-like><span aria-hidden="true">♥</span><span class="num">128</span></button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="gift" data-name="九牛豆精品尊享礼盒">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=600&q=70" alt="九牛豆精品尊享礼盒包装正面，内含多款豆品" loading="lazy" width="600" height="412"></div>
+          <div class="card-body">
+            <h3>九牛豆精品尊享礼盒</h3>
+            <p>六款风味组合装，配定制腰封与手提礼袋，适合节庆拜访与企业伴手礼。</p>
+            <div class="card-meta">
+              <span class="price">¥ 198 起</span>
+              <span>
+                <button class="fav-btn" type="button" aria-label="收藏尊享礼盒" data-fav>♡</button>
+                <button class="like-btn" type="button" data-like><span aria-hidden="true">♥</span><span class="num">342</span></button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="bake" data-name="豆香烘焙薄脆">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=600&q=70" alt="豆香烘焙薄脆整齐摆盘，呈现金黄酥脆质地" loading="lazy" width="600" height="412"></div>
+          <div class="card-body">
+            <h3>豆香烘焙薄脆</h3>
+            <p>以豆粉替代部分面粉的薄脆配方，口感轻盈，油感低，搭配咖啡也合适。</p>
+            <div class="card-meta">
+              <span class="price">¥ 45 起</span>
+              <span>
+                <button class="fav-btn" type="button" aria-label="收藏豆香烘焙薄脆" data-fav>♡</button>
+                <button class="like-btn" type="button" data-like><span aria-hidden="true">♥</span><span class="num">96</span></button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tea" data-name="茶点豆酥拼盘">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=600&q=70" alt="茶点豆酥拼盘与一壶清茶摆放于木桌" loading="lazy" width="600" height="412"></div>
+          <div class="card-body">
+            <h3>茶点豆酥拼盘</h3>
+            <p>低糖配方豆酥，外酥内松，配乌龙与红茶都能保持清爽的收口。</p>
+            <div class="card-meta">
+              <span class="price">¥ 68 起</span>
+              <span>
+                <button class="fav-btn" type="button" aria-label="收藏茶点豆酥拼盘" data-fav>♡</button>
+                <button class="like-btn" type="button" data-like><span aria-hidden="true">♥</span><span class="num">154</span></button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="snack" data-name="五香鹰嘴豆">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1610725664285-7c57e6eeac3f?auto=format&fit=crop&w=600&q=70" alt="五香鹰嘴豆盛于白瓷碗中，颗粒均匀" loading="lazy" width="600" height="412"></div>
+          <div class="card-body">
+            <h3>五香鹰嘴豆</h3>
+            <p>颗粒紧实有嚼劲，香料配比经过多轮调整，咸度克制，越嚼越香。</p>
+            <div class="card-meta">
+              <span class="price">¥ 42 起</span>
+              <span>
+                <button class="fav-btn" type="button" aria-label="收藏五香鹰嘴豆" data-fav>♡</button>
+                <button class="like-btn" type="button" data-like><span aria-hidden="true">♥</span><span class="num">211</span></button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="gift" data-name="企业定制伴手礼套装">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1549007994-cb92caebd54b?auto=format&fit=crop&w=600&q=70" alt="企业定制伴手礼套装外观，可印企业标识" loading="lazy" width="600" height="412"></div>
+          <div class="card-body">
+            <h3>企业定制伴手礼套装</h3>
+            <p>支持腰封与礼袋打样，最小起订量灵活，适合年会、答谢与客户维护。</p>
+            <div class="card-meta">
+              <span class="price">¥ 158 起</span>
+              <span>
+                <button class="fav-btn" type="button" aria-label="收藏企业定制伴手礼套装" data-fav>♡</button>
+                <button class="like-btn" type="button" data-like><span aria-hidden="true">♥</span><span class="num">87</span></button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有找到匹配的九牛豆精品单品，试试更换关键词或点击“重置筛选”。</p>
+    </div>
+  </section>
+
+  <section id="craft" aria-labelledby="craft-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">工艺标准</span>
+        <h2 id="craft-title">从一颗豆到一份成品，四道不能省的工序</h2>
+        <p>九牛豆精品把工艺拆解成可以核验的节点。我们更愿意把过程讲清楚，让每一份产品都有据可依。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <span class="idx">01 / SOURCING</span>
+          <h3>产地直采与批次检测</h3>
+          <p>与固定产区合作，按季度送检水分、杂质与农残指标。原料入库前完成抽样筛选，颗粒不匀与破损豆在源头剔除。</p>
+        </div>
+        <div class="feature">
+          <span class="idx">02 / PROCESS</span>
+          <h3>浸泡与蒸制的节奏控制</h3>
+          <p>浸泡时长按豆种与季节温度动态调整，蒸制分段控温，避免表熟内生。这道工序决定了后续烘焙的香气基础。</p>
+        </div>
+        <div class="feature">
+          <span class="idx">03 / ROAST</span>
+          <h3>低温慢烘与风味定型</h3>
+          <p>采用低温长时烘焙，让香气缓慢析出而非焦化产生。每批记录时间与温度曲线，保证不同批次口感接近。</p>
+        </div>
+        <div class="feature">
+          <span class="idx">04 / PACKING</span>
+          <h3>小批量分装与新鲜出货</h3>
+          <p>成品按订单节奏分装，减少长时间堆放。包装采用避光与阻氧材料，让豆香在运输途中保持稳定。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="story" class="bg-white" aria-labelledby="story-title">
+    <div class="container split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=800&q=70" alt="九牛豆精品工作台，豆品制作与分装场景" loading="lazy" width="800" height="600">
+      </figure>
+      <div class="txt">
+        <span class="section-tag">品牌故事</span>
+        <h2 id="story-title">一间把豆子当主角的工坊</h2>
+        <p>九牛豆精品起步于一间小型豆品工坊，最初的动力来自一个朴素的观察：很多人喜欢豆香，却买不到口感稳定、配料干净的豆制零食。于是我们把精力放在原料和工艺上，用一次次小批量的实验，把“好吃”变成可以重复的状态。</p>
+        <p>如今品牌扩展出即食零食、烘焙薄脆与精品礼盒三条产品线，但工作方式没有变——先做小样，再定配方；先看原料，再谈成本。我们希望用户打开九牛豆精品的包装时，闻到的第一缕气味就来自豆子本身。</p>
+        <blockquote>“好豆子的味道，经得起少放一点调料的考验。”</blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">常见问答</span>
+        <h2 id="faq-title">关于选购、储存与定制的问题</h2>
+        <p>整理了用户在咨询九牛豆精品时最常提到的几个问题，点击即可展开查看。</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">豆制零食的保质期一般多久？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>即食类产品常温避光保存通常为 6 至 9 个月，烘焙薄脆建议开封后尽快食用并密封。具体日期以包装标注为准，生产日期均标注在封口处。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">礼盒定制需要提前多久预约？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常规款礼盒建议提前 7 至 10 个工作日确认，涉及腰封印刷或专属包装打样，建议预留 15 个工作日以上，节前高峰期会更早排期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">产品配料表是否简洁可查？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>每款九牛豆精品产品的外包装均完整标注配料、净含量与储存方式，调味类产品会明确标出香辛料来源类别，方便有忌口需求的用户判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以小批量试吃后再下单吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>支持试吃装组合，适合初次接触九牛豆精品的用户与正在评估团购方案的企业客户，试吃装可选择主要风味各一份。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="contact-title">需要一份贴合场景的礼盒方案？</h2>
+          <p>留下你的用途与预算区间，九牛豆精品顾问会在一个工作日内给出组合建议与打样时间表。</p>
+        </div>
+        <div style="display:flex;gap:.8rem;flex-wrap:wrap">
+          <a class="btn btn-primary" href="mailto:hello@jiuniudou.example">发送需求邮件</a>
+          <a class="btn btn-ghost" href="#products">先看现有系列</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>九牛豆精品</h3>
+        <p>专注精选原产地豆制品与手工烘焙零食，以稳定工艺与小批量新鲜制作，服务日常零食与企业礼赠场景。本页内容更新于 2026 年 12 月。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#products">精选豆品系列</a></li>
+          <li><a href="#craft">工艺标准说明</a></li>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务与联系</h3>
+        <ul>
+          <li>礼盒定制打样咨询</li>
+          <li>企业团购阶梯报价</li>
+          <li>门店体验与试吃预约</li>
+          <li>hello@jiuniudou.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 九牛豆精品 保留所有权利</span>
+      <span>精选豆制品 · 手工烘焙零食 · 礼盒定制</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('siteNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰';
+    }
+  });
+
+  document.querySelectorAll('.site-nav a').forEach(function(a){
+    a.addEventListener('click', function(){
+      document.querySelectorAll('.site-nav a').forEach(function(x){x.classList.remove('active')});
+      a.classList.add('active');
+    });
+  });
+
+  var grid = document.getElementById('productGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = document.querySelectorAll('.chip');
+  var search = document.getElementById('productSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (search.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentCat === 'all' || card.dataset.cat === currentCat;
+      var name = (card.dataset.name || '').toLowerCase();
+      var textOk = !q || name.indexOf(q) > -1 || card.textContent.toLowerCase().indexOf(q) > -1;
+      var show = catOk && textOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){c.classList.remove('active')});
+      chip.classList.add('active');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  search.addEventListener('input', function(){
+    applyFilter();
+    if(search.value.trim() && grid.querySelectorAll('.card:not([style*="none"])').length === 0){
+      showToast('未找到相关豆品，可尝试其他关键词');
+    }
+  });
+
+  document.getElementById('resetFilter').addEventListener('click', function(){
+    search.value = '';
+    currentCat = 'all';
+    chips.forEach(function(c){c.classList.remove('active')});
+    chips[0].classList.add('active');
+    applyFilter();
+    showToast('已重置筛选条件');
+  });
+
+  // 点赞
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('[data-like]');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        numEl.textContent = n - 1;
+      }else{
+        likeBtn.classList.add('liked');
+        numEl.textContent = n + 1;
+        showToast('已点赞，感谢支持九牛豆精品');
+      }
+      return;
+    }
+    var favBtn = e.target.closest('[data-fav]');
+    if(favBtn){
+      var faved = favBtn.classList.toggle('faved');
+      favBtn.textContent = faved ? '★' : '♡';
+      favBtn.setAttribute('aria-label', (faved ? '取消收藏 ' : '收藏 ') + favBtn.getAttribute('aria-label').replace(/^(取消)?收藏 /,''));
+      showToast(faved ? '已加入收藏清单' : '已取消收藏');
+    }
+  });
+
+  // FAQ
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // Back to top
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
