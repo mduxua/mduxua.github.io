@@ -1,0 +1,804 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>高达模型78动漫官网_高达模型拼装资讯_模型制作与收藏指南</title>
+<meta name="description" content="高达模型78动漫官网聚焦高达模型选购、拼装、涂装与收藏，提供机型解析、制作教程、新品资讯与社区互动，助力模型爱好者进阶。">
+<meta name="keywords" content="高达模型,78动漫,拼装模型,模型制作,高达模型收藏">
+<link rel="canonical" href="https://www.gundam78-official.example/">
+<meta property="og:title" content="高达模型78动漫官网_高达模型拼装资讯_模型制作与收藏指南">
+<meta property="og:description" content="高达模型78动漫官网提供高达模型机型解析、拼装教程、涂装技巧与收藏交流，陪伴每位模型爱好者持续进阶。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-deep:#123c4d;
+  --brand-light:#e3eef2;
+  --accent:#f08a24;
+  --accent-soft:#fdf0e2;
+  --ink:#18262d;
+  --ink-soft:#4a5c66;
+  --line:#d3dde2;
+  --bg:#f5f8f9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(18,60,77,.09);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,16.5px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+h1,h2,h3{line-height:1.3;letter-spacing:.2px;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.2vw,2.9rem)}
+h2{font-size:clamp(1.35rem,2.6vw,1.95rem)}
+h3{font-size:clamp(1.05rem,1.7vw,1.25rem)}
+p{margin:0 0 1em}
+ul{margin:0;padding-left:1.15em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 clamp(14px,3vw,28px)}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand-deep);color:#fff;padding:10px 16px;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.93);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:16px;min-height:64px}
+.logo{
+  font-weight:800;font-size:1.12rem;color:var(--brand-deep);letter-spacing:.5px;
+  display:flex;align-items:center;gap:8px;white-space:nowrap;
+}
+.logo span.mark{
+  width:30px;height:30px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;font-size:.82rem;display:grid;place-items:center;font-weight:800;
+}
+nav.main{margin-left:auto}
+nav.main ul{list-style:none;display:flex;gap:4px;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{
+  display:block;padding:8px 12px;border-radius:9px;color:var(--ink-soft);
+  font-size:.94rem;font-weight:600;text-decoration:none;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-light);color:var(--brand-deep);text-decoration:none}
+nav.main a.active{color:var(--brand-deep);background:var(--brand-light)}
+.burger{
+  display:none;margin-left:auto;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-deep);border-radius:10px;width:44px;height:42px;font-size:1.15rem;cursor:pointer;
+}
+.burger:active{transform:scale(.96)}
+
+/* hero */
+.hero{
+  background:linear-gradient(160deg,var(--brand-deep) 0%,#1f6f8b 55%,#2a8fa8 100%);
+  color:#eaf4f8;position:relative;overflow:hidden;
+  padding:clamp(44px,7vw,86px) 0 clamp(40px,6vw,72px);
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-20%;width:52vw;height:52vw;border-radius:50%;
+  background:radial-gradient(circle at 40% 40%,rgba(240,138,36,.30),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(20px,4vw,52px);align-items:center;position:relative;z-index:1}
+.hero h1{color:#fff;margin-bottom:.5em}
+.hero .lead{font-size:clamp(1rem,1.5vw,1.12rem);color:#d5e9f0;max-width:34em}
+.badge-row{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 22px}
+.badge{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.26);
+  color:#eaf6fa;padding:5px 12px;border-radius:999px;font-size:.82rem;font-weight:600;
+}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.btn{
+  display:inline-block;padding:12px 22px;border-radius:11px;font-weight:700;font-size:.96rem;
+  border:0;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  text-decoration:none;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn-primary{background:var(--accent);color:#33200a;box-shadow:0 8px 20px rgba(240,138,36,.35)}
+.btn-primary:hover{background:#ffa348;color:#2b1a06}
+.btn-ghost{background:rgba(255,255,255,.12);color:#eaf6fa;border:1px solid rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:0 22px 46px rgba(4,26,35,.4);
+  border:1px solid rgba(255,255,255,.2);
+}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:26px}
+.hero-stats div{background:rgba(255,255,255,.1);border-radius:12px;padding:12px 10px;text-align:center}
+.hero-stats b{display:block;font-size:clamp(1.15rem,2vw,1.5rem);color:#fff}
+.hero-stats span{font-size:.78rem;color:#c3dde6}
+
+/* sections */
+section{padding:clamp(40px,5.5vw,74px) 0}
+section:nth-of-type(even){background:#fff}
+.sec-head{max-width:60em;margin-bottom:clamp(20px,3vw,34px)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.6px;
+  color:var(--brand);background:var(--brand-light);padding:4px 12px;border-radius:999px;margin-bottom:12px;
+}
+.sec-head p{color:var(--ink-soft);margin-bottom:0}
+
+.grid{display:grid;gap:clamp(14px,2vw,22px)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(16px,2.2vw,24px);box-shadow:0 2px 10px rgba(18,60,77,.05);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d3dd}
+.card h3{color:var(--brand-deep)}
+.card p{color:var(--ink-soft);font-size:.95rem}
+.card p:last-child{margin-bottom:0}
+.card .thumb{border-radius:10px;overflow:hidden;margin:-4px -4px 14px}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .35s ease}
+.card:hover .thumb img{transform:scale(1.05)}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:20px}
+.search{
+  flex:1 1 260px;display:flex;gap:8px;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:6px 8px;
+}
+.search input{
+  flex:1;border:0;background:transparent;padding:9px 8px;font:inherit;color:var(--ink);min-width:0;
+}
+.search input:focus{outline:none}
+.search button{
+  border:0;background:var(--brand);color:#fff;border-radius:9px;padding:0 16px;font:inherit;
+  font-weight:700;cursor:pointer;
+}
+.search button:hover{background:var(--brand-deep)}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:7px 14px;border-radius:999px;font-size:.85rem;font-weight:600;cursor:pointer;
+  transition:all .18s ease;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-deep)}
+.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty{
+  display:none;padding:26px;text-align:center;color:var(--ink-soft);
+  background:var(--accent-soft);border-radius:12px;border:1px dashed #f0c08d;
+}
+.empty.show{display:block}
+
+.model-meta{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:12px 0 0;font-size:.82rem;color:var(--brand-deep)}
+.model-meta li{background:var(--brand-light);padding:3px 10px;border-radius:999px}
+.card-actions{display:flex;gap:10px;align-items:center;margin-top:14px;flex-wrap:wrap}
+.iconbtn{
+  display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-soft);border-radius:999px;padding:6px 14px;font:inherit;font-size:.85rem;
+  cursor:pointer;transition:all .18s ease;
+}
+.iconbtn:hover{border-color:var(--accent);color:#a4590b}
+.iconbtn.liked{background:#ffe9d3;border-color:var(--accent);color:#a4590b;font-weight:700}
+.iconbtn.saved{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+
+/* steps */
+.steps{counter-reset:step;display:grid;gap:14px}
+.step{
+  display:grid;grid-template-columns:54px 1fr;gap:16px;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px;
+}
+.steps .step::before{
+  counter-increment:step;content:counter(step);
+  display:grid;place-items:center;width:48px;height:48px;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand),#2a8fa8);color:#fff;font-weight:800;font-size:1.05rem;
+}
+.step h3{margin-bottom:.3em;font-size:1.05rem}
+.step p{margin-bottom:0;color:var(--ink-soft);font-size:.94rem}
+
+/* timeline / news */
+.news-list{display:grid;gap:12px;list-style:none;padding:0;margin:0}
+.news-list li{
+  display:grid;grid-template-columns:92px 1fr;gap:16px;align-items:baseline;
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:12px;padding:14px 18px;transition:border-color .2s,box-shadow .2s;
+}
+.news-list li:hover{border-left-color:var(--accent);box-shadow:var(--shadow)}
+.news-list time{font-size:.82rem;color:var(--brand);font-weight:700}
+.news-list b{display:block;color:var(--brand-deep)}
+.news-list span{font-size:.9rem;color:var(--ink-soft)}
+
+/* faq */
+.faq{display:grid;gap:10px;max-width:64em}
+.q-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.q-item button{
+  width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:700;
+  color:var(--brand-deep);padding:16px 18px;display:flex;justify-content:space-between;gap:14px;
+  cursor:pointer;
+}
+.q-item button:hover{background:var(--brand-light)}
+.q-item .ans{display:none;padding:0 18px 16px;color:var(--ink-soft);font-size:.94rem}
+.q-item.open .ans{display:block}
+.q-item .sign{transition:transform .2s ease;color:var(--brand);font-weight:800}
+.q-item.open .sign{transform:rotate(45deg)}
+
+/* community */
+.community{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(18px,3vw,34px);align-items:center}
+.comm-panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(18px,2.4vw,26px);box-shadow:var(--shadow)}
+.comm-list{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.comm-list li{display:flex;gap:10px;font-size:.93rem;color:var(--ink-soft)}
+.comm-list li::before{content:"◆";color:var(--accent);font-size:.75rem;line-height:1.9}
+.share-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+
+/* footer */
+footer.site{
+  background:var(--brand-deep);color:#c6dde5;padding:clamp(34px,4.5vw,56px) 0 20px;font-size:.92rem;
+}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:14px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(18px,3vw,34px)}
+.foot-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.foot-grid a{color:#c6dde5}
+.foot-grid a:hover,.foot-grid a:focus-visible{color:var(--accent)}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:30px;padding-top:16px;
+  display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:.84rem;color:#9fbfca;
+}
+.logo-foot{font-weight:800;color:#fff;font-size:1.05rem;margin-bottom:10px}
+
+/* toast + top */
+#toast{
+  position:fixed;left:50%;bottom:30px;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:11px 20px;border-radius:999px;
+  font-size:.9rem;box-shadow:0 12px 28px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 22px rgba(18,60,77,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s,background .2s,transform .2s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--accent);transform:translateY(-3px)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:28px}
+  .hero-figure{order:-1}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .community{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 26px rgba(18,60,77,.12);
+    max-height:0;overflow:hidden;transition:max-height .28s ease;
+  }
+  nav.main.open{max-height:340px}
+  nav.main ul{flex-direction:column;padding:8px}
+  nav.main a{padding:12px 14px}
+  .g3,.g2{grid-template-columns:1fr}
+  .step{grid-template-columns:44px 1fr;gap:12px}
+  .steps .step::before{width:40px;height:40px;font-size:.95rem}
+  .news-list li{grid-template-columns:1fr;gap:4px}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:8px}
+  .foot-grid{grid-template-columns:1fr}
+  .community{padding-bottom:0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <div class="logo"><span class="mark">78</span>高达模型78动漫官网</div>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">☰</button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#models" class="nav-link">机型图鉴</a></li>
+        <li><a href="#craft" class="nav-link">制作工艺</a></li>
+        <li><a href="#news" class="nav-link">新品资讯</a></li>
+        <li><a href="#faq" class="nav-link">常见问题</a></li>
+        <li><a href="#community" class="nav-link">模友社区</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="home" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="hero-title">高达模型78动漫官网：让每一台机体都值得被认真对待</h1>
+        <p class="lead">从第一盒入门拼装到高阶旧化改造，高达模型78动漫官网整理机型资料、制作方法与收藏经验，用清晰的信息与可靠的步骤，陪你把塑料零件变成有故事的机体。</p>
+        <div class="badge-row">
+          <span class="badge">新手入门路线</span>
+          <span class="badge">涂装与旧化技巧</span>
+          <span class="badge">收藏收纳建议</span>
+          <span class="badge">模友作品交流</span>
+        </div>
+        <div class="cta">
+          <a class="btn btn-primary" href="#models">浏览机型图鉴</a>
+          <a class="btn btn-ghost" href="#craft">查看制作流程</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>6</b><span>核心制作环节</span></div>
+          <div><b>120+</b><span>机型解析条目</span></div>
+          <div><b>2026</b><span>年度内容更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/id/1076/900/700" alt="模型爱好者在工作台上组装高达模型零件，桌面摆放剪钳与打磨工具" width="900" height="700" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="models" aria-labelledby="models-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">MODEL ARCHIVE</span>
+        <h2 id="models-title">高达模型机型图鉴与筛选</h2>
+        <p>按比例、题材与制作难度整理常见机体，输入关键词即可快速定位，点击标签可切换分类。每一条目都标注版本特点与适合人群，方便你按预算和工期做选择。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search">
+          <label class="skip" for="kw">搜索机型</label>
+          <input id="kw" type="search" placeholder="搜索机体、比例或题材，如 独角兽 / 1/144 / 旧化" autocomplete="off">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+        <div class="tags" role="group" aria-label="题材筛选">
+          <button class="tag" data-cat="all" aria-pressed="true">全部</button>
+          <button class="tag" data-cat="uc" aria-pressed="false">宇宙世纪</button>
+          <button class="tag" data-cat="hd" aria-pressed="false">后殖民纪元</button>
+          <button class="tag" data-cat="seed" aria-pressed="false">新世代</button>
+          <button class="tag" data-cat="custom" aria-pressed="false">改色与旧化</button>
+        </div>
+      </div>
+
+      <div class="grid g3" id="modelGrid">
+        <article class="card" data-cat="uc" data-key="独角兽 rg 1/144 白 爆甲 变形">
+          <div class="thumb"><img src="https://picsum.photos/id/1062/640/400" alt="白色独角兽高达模型摆件展示爆甲形态细节" width="640" height="400" loading="lazy"></div>
+          <h3>独角兽高达 · 爆甲形态</h3>
+          <p>以心理感应装甲展开为卖点，适合想练习精细分色与隐藏水口处理的玩家。拆件时注意保持关节松紧，避免反复变形导致结构疲劳。</p>
+          <ul class="model-meta"><li>1/144</li><li>难度 中高</li><li>工期 5 天</li></ul>
+          <div class="card-actions">
+            <button class="iconbtn like" type="button" aria-label="为独角兽高达点赞">♥ 赞 <i>128</i></button>
+            <button class="iconbtn save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="hd" data-key="巴巴托斯 1/100 骨架 手涂 铁血">
+          <div class="thumb"><img src="https://picsum.photos/id/1024/640/400" alt="巴巴托斯高达模型骨架结构与手涂金属色质感展示" width="640" height="400" loading="lazy"></div>
+          <h3>巴巴托斯 · 骨架特化</h3>
+          <p>外露骨架比例高，是练习干扫与金属漆的理想选择。建议先用薄喷补土统一底色，再用浅银干扫提亮棱角，层次感会明显提升。</p>
+          <ul class="model-meta"><li>1/100</li><li>难度 中</li><li>工期 4 天</li></ul>
+          <div class="card-actions">
+            <button class="iconbtn like" type="button" aria-label="为巴巴托斯高达点赞">♥ 赞 <i>96</i></button>
+            <button class="iconbtn save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="seed" data-key="强袭自由 1/144 金色 喷漆 新手">
+          <div class="thumb"><img src="https://picsum.photos/id/1035/640/400" alt="强袭自由高达模型金色骨架喷漆完成品" width="640" height="400" loading="lazy"></div>
+          <h3>强袭自由 · 金架简喷</h3>
+          <p>轮廓流畅、分件合理，是新手建立信心的好起点。采用罐喷金后局部渗线，可以在短时间内获得干净而醒目的成品效果。</p>
+          <ul class="model-meta"><li>1/144</li><li>难度 低</li><li>工期 2 天</li></ul>
+          <div class="card-actions">
+            <button class="iconbtn like" type="button" aria-label="为强袭自由高达点赞">♥ 赞 <i>204</i></button>
+            <button class="iconbtn save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="uc" data-key="扎古 军绿色 旧化 做旧 量产">
+          <div class="thumb"><img src="https://picsum.photos/id/1074/640/400" alt="军绿色扎古高达模型旧化做旧处理后的战损效果" width="640" height="400" loading="lazy"></div>
+          <h3>量产扎古 · 战损旧化</h3>
+          <p>厚重机体天然适配做旧风格。用海绵轻拍掉漆、以粉彩加深凹陷，再在关节处补上油渍，整机气质会从“新玩具”转为“战场老兵”。</p>
+          <ul class="model-meta"><li>1/144</li><li>难度 中</li><li>工期 6 天</li></ul>
+          <div class="card-actions">
+            <button class="iconbtn like" type="button" aria-label="为量产扎古点赞">♥ 赞 <i>73</i></button>
+            <button class="iconbtn save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="custom" data-key="浮雕 场景 地台 改色 展示">
+          <div class="thumb"><img src="https://picsum.photos/id/1027/640/400" alt="高达模型场景地台与手工改色涂装局部特写" width="640" height="400" loading="lazy"></div>
+          <h3>场景地台 · 主题改色</h3>
+          <p>给机体配一个合适的地台，展示效果会提升一个层级。石膏与砂石塑出废墟质感，再用低饱和冷色统一环境，机体主体便自然跳出来。</p>
+          <ul class="model-meta"><li>1/144</li><li>难度 高</li><li>工期 8 天</li></ul>
+          <div class="card-actions">
+            <button class="iconbtn like" type="button" aria-label="为场景地台作品点赞">♥ 赞 <i>57</i></button>
+            <button class="iconbtn save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="custom" data-key="海牛 半光 渐变 喷涂 定制">
+          <div class="thumb"><img src="https://picsum.photos/id/1043/640/400" alt="海牛高达模型半光白色涂装与渐变阴影处理" width="640" height="400" loading="lazy"></div>
+          <h3>海牛 · 半光渐变</h3>
+          <p>白色机体最怕发黄与生硬。采用淡灰阴影喷涂配合半光保护漆，可在明快的白调中保留结构起伏，日常陈列也不易积灰显脏。</p>
+          <ul class="model-meta"><li>1/144</li><li>难度 中高</li><li>工期 7 天</li></ul>
+          <div class="card-actions">
+            <button class="iconbtn like" type="button" aria-label="为海牛高达点赞">♥ 赞 <i>141</i></button>
+            <button class="iconbtn save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="empty">没有匹配的机型，试试换一个关键词，或点击“全部”查看完整列表。</p>
+    </div>
+  </section>
+
+  <section id="craft" aria-labelledby="craft-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">WORKFLOW</span>
+        <h2 id="craft-title">高达模型制作流程：从剪下第一刀到入柜展示</h2>
+        <p>顺序正确，成品质量就稳了一半。以下六个环节按实际制作节奏排列，每一步都给出关键注意点，适合边做边对照。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div>
+            <h3>拆件与清理水口</h3>
+            <p>先从板件上剪下零件并留出少量水口，再用笔刀平切、砂纸逐级打磨。干净的接缝决定了后续上色是否顺滑，也是新手最容易被忽略的高速步骤。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h3>试组与假组调整</h3>
+            <p>上色前先整体假组，确认关节松紧与可动范围。过紧的轴位用砂纸轻磨，过松的部位则在内部垫薄胶，避免后期反复拆装磨损表面。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h3>清洗与底漆</h3>
+            <p>塑料表面的脱模剂会影响附着。用中性洗剂清洁后晾干，薄喷一层底漆统一底色，同时让细小瑕疵更容易被发现与修补。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h3>分色喷涂与手涂补色</h3>
+            <p>大面积用喷笔薄喷多遍，小面积细节借助手涂。每次喷涂间隔足够时间让溶剂挥发，防止漆膜发粘或出现橘皮状表面。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h3>渗线与旧化</h3>
+            <p>深色渗线液能立刻拉开装甲层次；旧化则要克制，重点在关节、散热口与边角。过量做旧会让整机发灰，反而失去辨识度。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h3>保护漆与收藏展示</h3>
+            <p>最后上一层消光或半光保护漆定型，既能统一光泽，也能减少把玩与灰尘造成的磨损。入柜时避光、避潮，可有效延缓塑料老化发黄。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">NEWS &amp; NOTES</span>
+        <h2 id="news-title">高达模型资讯速览</h2>
+        <p>围绕发售节奏、工具更新与活动安排整理近期动态，帮助你把时间与预算安排得更从容。</p>
+      </div>
+      <ul class="news-list">
+        <li>
+          <time datetime="2026-12-18">12-18</time>
+          <div><b>年末批次补货提醒</b><span>多款热门比例机型进入补货周期，建议提前收藏心动机体，留意门店与线上同步上架的时间差。</span></div>
+        </li>
+        <li>
+          <time datetime="2026-12-12">12-12</time>
+          <div><b>冬季干燥期的喷漆建议</b><span>低温与低湿度会拖慢漆膜固化。可在室内维持稳定温度，并在喷后留足静置时间，减少返工。</span></div>
+        </li>
+        <li>
+          <time datetime="2026-12-05">12-05</time>
+          <div><b>线上海报征集开启</b><span>面向模友征集“我的年度机体”主题作品，鼓励分享从素组到完成上色的完整记录与心得。</span></div>
+        </li>
+        <li>
+          <time datetime="2026-11-27">11-27</time>
+          <div><b>工具耗材更新</b><span>细刃笔刀与多目数砂纸组合套装上新，适合需要精细打磨水口与曲面转角的玩家。</span></div>
+        </li>
+        <li>
+          <time datetime="2026-11-19">11-19</time>
+          <div><b>新手工作坊周末开课</b><span>内容覆盖素组、渗线与基础旧化，现场提供工具试用，帮助零基础模友完成第一台成品。</span></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">高达模型常见问题</h2>
+        <p>把最常被问到的疑问集中回答，点击条目即可展开查看。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="q-item">
+          <button type="button" aria-expanded="false">新手第一台高达模型该怎么选？<span class="sign">＋</span></button>
+          <div class="ans">优先选择分件简单、比例适中、配色不复杂的机体。1/144 级别的入门款零件数量友好，即使第一次做也能在两三步内看到结构成形，成就感更直接。</div>
+        </div>
+        <div class="q-item">
+          <button type="button" aria-expanded="false">不做喷涂，只做素组也能出效果吗？<span class="sign">＋</span></button>
+          <div class="ans">完全可以。认真清理水口、适度渗线、贴好标识贴纸，再上一层消光保护漆，素组作品的完成度就能明显提高，而且更省预算与工期。</div>
+        </div>
+        <div class="q-item">
+          <button type="button" aria-expanded="false">白色机体放久了发黄怎么办？<span class="sign">＋</span></button>
+          <div class="ans">避开阳光直射与潮湿环境是根本办法。已上色的机体可依靠半光或消光保护漆延缓老化；已经轻微发黄的零件，可尝试清洁表面后局部补色。</div>
+        </div>
+        <div class="q-item">
+          <button type="button" aria-expanded="false">收藏的模型如何收纳更省空间？<span class="sign">＋</span></button>
+          <div class="ans">建议按比例分区、按题材归类，常用展示位放在视线高度。带可动关节的机体避免长期挤压姿势，可在柜内放置干燥剂并定期通风。</div>
+        </div>
+        <div class="q-item">
+          <button type="button" aria-expanded="false">旧化做过头了还能补救吗？<span class="sign">＋</span></button>
+          <div class="ans">可以。用同色系浅色漆局部提亮高处，或在重点部位重新喷涂薄层底漆，再补上高光棱线，能把过深的污渍感拉回平衡状态。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="community" aria-labelledby="community-title">
+    <div class="wrap community">
+      <div>
+        <span class="eyebrow">COMMUNITY</span>
+        <h2 id="community-title">模友社区与经验交流</h2>
+        <p>制作过程中的犹豫与踩坑，往往在交流中变得清晰。高达模型78动漫官网鼓励用完整的制作记录说话：从开盒、假组到最终拍照，把每一步的依据讲清楚，比一张成品图更有参考价值。</p>
+        <p>无论是第一次完成素组的新人，还是专注于旧化与场景改造的老玩家，都可以在这里找到与自己节奏相近的同伴，交换工具清单、漆料配比与拍摄布光经验。</p>
+        <div class="share-row">
+          <button class="btn btn-primary" type="button" id="shareBtn">分享本页给模友</button>
+          <button class="btn btn-ghost" type="button" id="copyBtn" style="background:var(--brand-light);color:var(--brand-deep);border-color:var(--line)">复制页面链接</button>
+        </div>
+      </div>
+      <aside class="comm-panel" aria-label="社区要点">
+        <h3>社区近期讨论主题</h3>
+        <ul class="comm-list">
+          <li>素组如何做到“干净而不单调”</li>
+          <li>干扫、渍洗与粉彩的先后顺序</li>
+          <li>小空间收藏柜的灯光与防尘方案</li>
+          <li>新手第一次喷涂需要准备哪些耗材</li>
+          <li>拍照时如何避免塑料反光与失焦</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <p class="logo-foot">高达模型78动漫官网</p>
+        <p>聚焦高达模型选购、拼装、涂装与收藏，提供机型解析、制作教程与模友交流。愿每一台机体，都被认真做完。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#models">机型图鉴</a></li>
+          <li><a href="#craft">制作工艺</a></li>
+          <li><a href="#news">新品资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助中心</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#community">模友社区</a></li>
+          <li><a href="#home">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容声明</h3>
+        <ul>
+          <li>机型信息以实际产品为准</li>
+          <li>工具使用请遵循安全规范</li>
+          <li>内容更新于 2026 年 12 月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 高达模型78动漫官网 · 立体拼装与收藏内容平台</span>
+      <span>关键词：高达模型、拼装模型、模型制作、模型收藏</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && nav.classList.contains('open')){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 机型筛选 */
+  var input = document.getElementById('kw');
+  var searchBtn = document.getElementById('searchBtn');
+  var tags = Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#modelGrid .card'));
+  var empty = document.getElementById('empty');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = (input.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var key = (card.getAttribute('data-key') || '') + ' ' + card.textContent.toLowerCase();
+      var okCat = (activeCat === 'all') || (cat === activeCat);
+      var okKey = !q || key.toLowerCase().indexOf(q) > -1;
+      var visible = okCat && okKey;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    empty.classList.toggle('show', shown === 0);
+  }
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    showToast('已按关键词筛选机型');
+  });
+  input.addEventListener('input', applyFilter);
+  input.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); showToast('已按关键词筛选机型'); }
+  });
+  tags.forEach(function(t){
+    t.addEventListener('click', function(){
+      tags.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+      t.setAttribute('aria-pressed','true');
+      activeCat = t.getAttribute('data-cat');
+      applyFilter();
+      showToast('已切换分类：' + t.textContent.trim());
+    });
+  });
+
+  /* 点赞、收藏 */
+  document.querySelectorAll('.iconbtn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('i');
+      var liked = btn.classList.toggle('liked');
+      var v = parseInt(num.textContent, 10) || 0;
+      num.textContent = liked ? v + 1 : Math.max(0, v - 1);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '感谢你的点赞' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.iconbtn.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹' : '已移出收藏夹');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('#faqList .q-item button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      var sign = btn.querySelector('.sign');
+      if(sign) sign.textContent = open ? '＋' : '＋';
+    });
+  });
+
+  /* 分享与复制 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = { title: document.title, text: '高达模型78动漫官网 · 机型图鉴与制作指南', url: location.href };
+    if(navigator.share){
+      navigator.share(data).catch(function(){ showToast('分享已取消，可尝试复制链接'); });
+    } else {
+      showToast('请使用浏览器菜单分享，或点击复制链接');
+    }
+  });
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制'); }, function(){ showToast('复制失败，请手动复制地址栏'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); showToast('页面链接已复制'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  /* 导航高亮 */
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.main a.nav-link'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var idx = sections.indexOf(en.target);
+          links.forEach(function(a, i){ a.classList.toggle('active', i === idx); });
+        }
+      });
+    }, { rootMargin:'-45% 0px -50% 0px' });
+    sections.forEach(function(s){ if(s) io.observe(s); });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"高达模型78动漫官网",
+      "url":"https://www.gundam78-official.example/",
+      "description":"高达模型78动漫官网聚焦高达模型选购、拼装、涂装与收藏，提供机型解析、制作教程与模友社区交流。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"高达模型78动漫官网",
+      "url":"https://www.gundam78-official.example/",
+      "description":"专注高达模型内容与制作经验分享的平台，涵盖机型图鉴、制作工艺与收藏指南。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"新手第一台高达模型该怎么选？","acceptedAnswer":{"@type":"Answer","text":"优先选择分件简单、比例适中、配色不复杂的机体，1/144 级别的入门款零件数量友好，容易建立信心。"}},
+        {"@type":"Question","name":"不做喷涂，只做素组也能出效果吗？","acceptedAnswer":{"@type":"Answer","text":"可以。认真清理水口、适度渗线、贴好标识贴纸，再上一层消光保护漆，素组作品完成度就能明显提高。"}},
+        {"@type":"Question","name":"白色机体放久了发黄怎么办？","acceptedAnswer":{"@type":"Answer","text":"避开阳光直射与潮湿环境是根本办法，已上色机体可依靠半光或消光保护漆延缓老化，轻微发黄可局部补色。"}}
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
